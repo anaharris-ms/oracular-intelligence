@@ -1,0 +1,741 @@
+/* Website appearance. Edit colors, fonts, spacing, and backgrounds here. */
+:root
+{
+	--ink: #2d134e;
+	--white: #fff;
+	--warm-accent: #c26008;
+	--brown-accent: #5c2d03;
+	--body-font: "Almarai", Arial, sans-serif;
+	--heading-font: "Ovo", Georgia, serif;
+}
+
+/* Fonts are served locally; their licenses are in assets/fonts/. */
+@font-face
+{
+	font-family: "Almarai";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("fonts/almarai-400.woff2") format("woff2");
+}
+
+@font-face
+{
+	font-family: "Almarai";
+	font-style: normal;
+	font-weight: 700;
+	font-display: swap;
+	src: url("fonts/almarai-700.woff2") format("woff2");
+}
+
+@font-face
+{
+	font-family: "Ovo";
+	font-style: normal;
+	font-weight: 400;
+	font-display: swap;
+	src: url("fonts/ovo-400.woff2") format("woff2");
+}
+
+*
+{
+	box-sizing: border-box;
+}
+
+body
+{
+	margin: 0;
+	background: #f7f6f8 url("background.svg") center top / 100% 1500px repeat-y;
+	color: var(--ink);
+	font-family: var(--body-font);
+	font-size: 1rem;
+	line-height: 1.5;
+}
+
+img
+{
+	display: block;
+	max-width: 100%;
+}
+
+a
+{
+	color: inherit;
+	text-underline-offset: 0.2em;
+	text-decoration-thickness: 1px;
+}
+
+a:hover
+{
+	text-decoration-thickness: 2px;
+}
+
+button, input, textarea
+{
+	font: inherit;
+}
+
+button, .button
+{
+	cursor: pointer;
+}
+
+:focus-visible
+{
+	outline: 3px solid var(--brown-accent);
+	outline-offset: 5px;
+}
+
+[hidden], .honeypot
+{
+	display: none !important;
+}
+
+h1, h2, h3, h4
+{
+	font-family: var(--heading-font);
+	font-weight: 400;
+	text-wrap: pretty;
+}
+
+h1
+{
+	margin: 0 0 0.35em;
+	font-size: clamp(2.6rem, 4.71vw, 4.5rem);
+	line-height: 1.056;
+}
+
+h2
+{
+	font-size: clamp(2rem, 3.27vw, 3rem);
+	line-height: 1.12;
+}
+
+h3
+{
+	font-size: 2.2rem;
+	line-height: 1.2;
+}
+
+h4
+{
+	font-size: 1.6rem;
+	line-height: 1.25;
+}
+
+p
+{
+	margin: 0 0 1.5em;
+}
+
+figure, blockquote
+{
+	margin: 0;
+}
+
+.section-shell
+{
+	width: 92%;
+	max-width: 1500px;
+	margin-inline: auto;
+}
+
+.theme-default
+{
+	background: transparent;
+}
+
+.theme-light
+{
+	background: rgb(255 255 255 / 25%);
+}
+
+.theme-white
+{
+	background: var(--white);
+}
+
+.site-header
+{
+	position: relative;
+	z-index: 1;
+	background: transparent;
+	box-shadow: 0 8px 14px rgb(45 19 78 / 15%);
+}
+
+.header-inner
+{
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 2rem;
+	width: 100%;
+	padding-inline: 4%;
+	max-width: none;
+	min-height: 225px;
+	margin-inline: auto;
+}
+
+.brand
+{
+	flex-shrink: 0;
+	width: 390px;
+}
+
+.brand img
+{
+	width: 100%;
+	height: auto;
+}
+
+.main-navigation
+{
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 1rem;
+}
+
+.main-navigation a
+{
+	padding-block: 0.7rem;
+	text-decoration: none;
+	white-space: nowrap;
+}
+
+.main-navigation a:hover, .main-navigation a[aria-current="page"]
+{
+	text-decoration: underline;
+}
+
+.menu-toggle
+{
+	display: none;
+	min-height: 44px;
+	padding: 0.5rem 1rem;
+	border: 1px solid currentColor;
+	border-radius: 0;
+	background: transparent;
+	color: inherit;
+}
+
+.skip-link
+{
+	position: absolute;
+	top: 1rem;
+	left: 1rem;
+	z-index: 5;
+	padding: 0.7rem 1rem;
+	transform: translateY(-200%);
+	background: var(--white);
+}
+
+.skip-link:focus
+{
+	transform: translateY(0);
+}
+
+.hero
+{
+	padding-block: 48px 90px;
+}
+
+.hero-grid
+{
+	display: grid;
+	grid-template-columns: 43% 1fr;
+	gap: 9.2%;
+	width: 96%;
+	max-width: none;
+	margin-left: 4%;
+	margin-right: 0;
+}
+
+.hero-deck
+{
+	margin: 1rem 0 0;
+	color: var(--brown-accent);
+	font-family: var(--heading-font);
+	font-size: 1.6rem;
+	line-height: 1.2;
+}
+
+.reflection
+{
+	color: var(--warm-accent);
+	font-size: 1.4rem;
+	font-style: italic;
+	text-align: center;
+}
+
+.prose h3 a
+{
+	color: var(--warm-accent);
+}
+
+.quote-rule
+{
+	width: 36%;
+	margin: 42px auto 36px;
+	border: 0;
+	border-top: 1px solid var(--ink);
+}
+
+.hero-quote
+{
+	margin-inline: 36px;
+}
+
+.hero-quote blockquote
+{
+	font-size: 1.4rem;
+	line-height: 1.5;
+}
+
+.hero-quote figcaption
+{
+	margin-top: 0.3rem;
+	text-align: right;
+}
+
+.photo img
+{
+	width: 100%;
+	height: auto;
+}
+
+.hero-photo img
+{
+	height: min(76.4vw, 1220px);
+	min-height: 44rem;
+	object-fit: cover;
+	object-position: center;
+}
+
+.reading-section
+{
+	padding-inline: 4%;
+	padding-block: 80px 100px;
+}
+
+.reading-grid
+{
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+	align-items: start;
+	gap: 7%;
+}
+
+.prose
+{
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.prose > h1, .reading-grid .prose > h2:first-child
+{
+	margin-top: 0;
+	margin-bottom: 0.5em;
+	font-size: clamp(2.6rem, 4.71vw, 4.5rem);
+	line-height: 1.056;
+}
+
+.prose h2, .prose h3, .prose h4
+{
+	margin-block: 1em 0.5em;
+}
+
+.prose blockquote
+{
+	margin: 2rem 1.5rem;
+	font-size: 1.25rem;
+}
+
+.prose figcaption
+{
+	margin-block: 1rem;
+}
+
+.prose ul, .prose ol
+{
+	padding-left: 1.5rem;
+}
+
+.prose li
+{
+	margin-bottom: 0.8rem;
+}
+
+.reading-photo
+{
+	margin-top: 0.5rem;
+}
+
+.session-layout .reading-photo
+{
+	grid-column: 1;
+	grid-row: 1;
+}
+
+.session-layout .prose
+{
+	grid-column: 2;
+	grid-row: 1;
+}
+
+.portrait-layout
+{
+	grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+	gap: 10%;
+}
+
+.portrait-layout .reading-photo
+{
+	width: min(100%, 400px);
+	justify-self: center;
+}
+
+.contact-form
+{
+	margin-top: 3rem;
+}
+
+.contact-form fieldset
+{
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+
+.contact-form legend
+{
+	margin-bottom: 1.2rem;
+	font-family: var(--heading-font);
+	font-size: 2rem;
+}
+
+.contact-form label
+{
+	display: block;
+	margin-bottom: 0.5rem;
+}
+
+.required-label
+{
+	font-size: 0.9rem;
+}
+
+.contact-form input:not([type="hidden"]):not([type="checkbox"]), .contact-form textarea
+{
+	display: block;
+	width: 100%;
+	min-height: 48px;
+	margin-bottom: 1.5rem;
+	padding: 0.8rem;
+	border: 1px solid var(--ink);
+	border-radius: 0;
+	background: var(--white);
+	color: var(--ink);
+}
+
+.contact-form textarea
+{
+	resize: vertical;
+}
+
+.button
+{
+	display: inline-block;
+	min-height: 48px;
+	padding: 1rem 1.7rem;
+	border: 1px solid var(--ink);
+	border-radius: 0;
+	background: var(--ink);
+	color: var(--white);
+	line-height: 1.3;
+	text-align: center;
+	text-decoration: none;
+	transition: background-color 150ms ease, color 150ms ease;
+}
+
+.button:hover
+{
+	background: transparent;
+	color: var(--ink);
+}
+
+.button:disabled
+{
+	cursor: wait;
+	opacity: 0.65;
+}
+
+.form-status
+{
+	margin: 1.5rem 0 0;
+	padding: 1rem;
+	border-left: 3px solid var(--ink);
+}
+
+.form-status[data-state="error"]
+{
+	border-color: #8b2525;
+}
+
+.article-shell
+{
+	max-width: 850px;
+}
+
+.article-shell h1
+{
+	margin-top: 2rem;
+	margin-bottom: 3rem;
+}
+
+.back-link
+{
+	display: inline-block;
+	padding-block: 0.5rem;
+}
+
+.writing-grid
+{
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 8%;
+	margin-top: 3rem;
+}
+
+.writing-card
+{
+	min-width: 0;
+}
+
+.writing-card h2 a
+{
+	text-decoration: none;
+}
+
+.writing-card h2 a:hover
+{
+	text-decoration: underline;
+}
+
+.writing-image img
+{
+	width: 100%;
+	aspect-ratio: 4 / 3;
+	object-fit: cover;
+}
+
+.site-footer
+{
+	padding-inline: 4%;
+	padding-block: 70px;
+	background: rgb(255 255 255 / 25%);
+}
+
+.footer-grid
+{
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	align-items: center;
+	gap: 3rem;
+}
+
+.site-footer h2
+{
+	margin: 0 0 1.7rem;
+}
+
+.footer-email
+{
+	justify-self: end;
+	font-size: clamp(1rem, 1.5vw, 1.4rem);
+	overflow-wrap: anywhere;
+}
+
+.visually-hidden
+{
+	position: absolute;
+	width: 1px;
+	height: 1px;
+	padding: 0;
+	overflow: hidden;
+	clip-path: inset(50%);
+	white-space: nowrap;
+}
+
+@media (max-width: 1150px)
+{
+	.brand
+	{
+		width: 290px;
+	}
+
+	.header-inner
+	{
+		min-height: 170px;
+		gap: 1.5rem;
+	}
+
+	.main-navigation
+	{
+		gap: 0.75rem;
+		font-size: 0.9rem;
+	}
+}
+
+@media (max-width: 950px)
+{
+	.header-inner
+	{
+		flex-wrap: wrap;
+		min-height: 125px;
+		padding-block: 0.5rem 1rem;
+		gap: 0.5rem 1rem;
+	}
+
+	.brand
+	{
+		width: 230px;
+		max-width: calc(100% - 6rem);
+	}
+
+	.has-js .menu-toggle
+	{
+		display: inline-block;
+	}
+
+	.main-navigation
+	{
+		flex-basis: 100%;
+		flex-direction: column;
+		align-items: stretch;
+		gap: 0;
+		padding-block: 1rem 0.5rem;
+		font-size: 1rem;
+	}
+
+	.has-js .main-navigation[data-open="false"]
+	{
+		display: none;
+	}
+
+	.main-navigation a
+	{
+		min-height: 44px;
+		padding: 0.75rem;
+	}
+
+	.hero-grid
+	{
+		grid-template-columns: 48% 1fr;
+		gap: 5%;
+	}
+
+	.hero-photo img
+	{
+		min-height: 38rem;
+	}
+
+	.hero-quote
+	{
+		margin-inline: 0;
+	}
+
+	.hero-quote blockquote
+	{
+		font-size: 1.2rem;
+	}
+}
+
+@media (max-width: 700px)
+{
+	.section-shell, .hero-grid
+	{
+		width: 90%;
+		margin-inline: auto;
+	}
+
+	.hero, .reading-section
+	{
+		padding-block: 42px 55px;
+	}
+
+	.hero-grid, .reading-grid, .portrait-layout, .writing-grid, .footer-grid
+	{
+		grid-template-columns: minmax(0, 1fr);
+		gap: 2.5rem;
+	}
+
+	.hero-photo img
+	{
+		height: auto;
+		min-height: 0;
+		aspect-ratio: 4 / 3;
+		object-fit: cover;
+	}
+
+	.hero-deck
+	{
+		font-size: 1.4rem;
+	}
+
+	.hero-copy h1
+	{
+		font-size: clamp(2.5rem, 9vw, 3.25rem);
+	}
+
+	.hero-quote
+	{
+		margin: 0;
+	}
+
+	.hero-quote blockquote
+	{
+		font-size: 1.2rem;
+	}
+
+	.quote-rule
+	{
+		margin-block: 2rem;
+	}
+
+	.session-layout .prose, .session-layout .reading-photo
+	{
+		grid-column: auto;
+		grid-row: auto;
+	}
+
+	.reading-photo
+	{
+		width: 100%;
+		max-width: 500px;
+		justify-self: center;
+	}
+
+	.reflection
+	{
+		font-size: 1.2rem;
+	}
+
+	.site-footer
+	{
+		padding-block: 45px;
+	}
+
+	.footer-email
+	{
+		justify-self: start;
+	}
+}
+
+@media (prefers-reduced-motion: reduce)
+{
+	.button
+	{
+		transition: none;
+	}
+}
