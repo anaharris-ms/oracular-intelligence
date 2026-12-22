@@ -45,7 +45,7 @@
 body
 {
 	margin: 0;
-	background: #f7f6f8 url("background.svg") center top / 100% 1500px repeat-y;
+	background: #f7f6f8 url("background.svg") center / cover no-repeat fixed;
 	color: var(--ink);
 	font-family: var(--body-font);
 	font-size: 1rem;
