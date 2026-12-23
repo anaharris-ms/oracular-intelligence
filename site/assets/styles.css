@@ -566,6 +566,40 @@ figure, blockquote
 	white-space: nowrap;
 }
 
+/* Videos beside the session text. */
+.session-videos
+{
+	grid-column: 1;
+	grid-row: 1;
+	display: grid;
+	align-content: start;
+	gap: 2.5rem;
+	min-width: 0;
+}
+
+.session-video iframe
+{
+	display: block;
+	width: 100%;
+	height: auto;
+	min-height: 200px;
+	aspect-ratio: 16 / 9;
+	border: 0;
+	background: #171019;
+}
+
+.session-video h2
+{
+	margin: 1rem 0 0;
+	font-size: 1.5rem;
+	line-height: 1.25;
+}
+
+.playlist-link
+{
+	margin: 0;
+}
+
 @media (max-width: 1150px)
 {
 	.brand
@@ -717,6 +751,15 @@ figure, blockquote
 	.footer-email
 	{
 		justify-self: start;
+	}
+}
+
+@media (max-width: 700px)
+{
+	.session-videos
+	{
+		grid-column: auto;
+		grid-row: auto;
 	}
 }
 

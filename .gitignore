@@ -1,0 +1,5 @@
+﻿.migration/
+.DS_Store
+Thumbs.db
+
+site/mockups/
