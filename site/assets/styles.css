@@ -306,10 +306,9 @@ figure, blockquote
 
 .hero-photo img
 {
-	height: min(76.4vw, 1220px);
-	min-height: 44rem;
-	object-fit: cover;
-	object-position: center;
+	height: auto;
+	min-height: 0;
+	object-fit: contain;
 }
 
 .reading-section
@@ -635,10 +634,6 @@ figure, blockquote
 		gap: 5%;
 	}
 
-	.hero-photo img
-	{
-		min-height: 38rem;
-	}
 
 	.hero-quote
 	{
@@ -670,13 +665,6 @@ figure, blockquote
 		gap: 2.5rem;
 	}
 
-	.hero-photo img
-	{
-		height: auto;
-		min-height: 0;
-		aspect-ratio: 4 / 3;
-		object-fit: cover;
-	}
 
 	.hero-deck
 	{
