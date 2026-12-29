@@ -15,6 +15,9 @@
 
 		<link rel="stylesheet" href="/assets/styles.css">
 
+		<script src="/assets/vendor/marked.umd.js" defer></script>
+		<script src="/assets/vendor/purify.min.js" defer></script>
+		<script src="/assets/text.js" defer></script>
 		<script src="/assets/script.js" defer></script>
 	</head>
 	<body>
@@ -49,15 +52,9 @@
 		</header>
 
 		<main id="main" tabindex="-1">
-			<section class="reading-section theme-light prose">
-				<h1>Page not found</h1>
-				<p>
-					This page may have moved. You can return home or get in touch.
-				</p>
-				<p>
-					<a class="button" href="/">Return home</a>
-				</p>
-			</section>
+			<section class="reading-section theme-light prose" data-text="/content/not-found.md">
+					<noscript><a href="/content/not-found.md">Read the page text</a></noscript>
+				</section>
 		</main>
 
 		<!-- FOOTER: Keep the contact details consistent across pages. -->
