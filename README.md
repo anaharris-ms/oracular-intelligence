@@ -83,3 +83,10 @@ and commit it there. Preview and review changes before committing to `main`.
 
 There is no framework, build command, package installation, or backend server.
 The contact form sends through Web3Forms, as before.
+
+## Traffic analytics
+
+Umami's tracking snippet is in the `<head>` of each page HTML file. It tracks
+`oracular-intelligence.net` and `www.oracular-intelligence.net`; local previews
+and the workers.dev address are excluded. View traffic in your Umami dashboard.
+When adding a new page, copy the head section so it includes the same snippet.
